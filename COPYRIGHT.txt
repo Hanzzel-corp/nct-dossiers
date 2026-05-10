@@ -1,0 +1,75 @@
+COPYRIGHT — Dossiers Hanzzel Corp / Proyecto NCT
+================================================
+
+© 2026 José Zamora — Hanzzel Corp. Todos los derechos reservados.
+
+Este repositorio contiene los siguientes documentos:
+
+  - NCT_La_gestacion_Dossier.pdf
+  - La_Quinta_Fuerza_Dossier.pdf
+
+Estos documentos son obras protegidas bajo la Ley 11.723 de Propiedad
+Intelectual de la República Argentina y los tratados internacionales
+sobre derechos de autor (Convenio de Berna, Tratado de la OMPI sobre
+Derecho de Autor).
+
+
+PERMITIDO SIN AUTORIZACIÓN PREVIA
+---------------------------------
+
+  - Lectura personal del contenido en cualquier dispositivo.
+  - Cita parcial con atribución apropiada al autor, conforme al
+    derecho de cita de la Ley 11.723 (artículo 10).
+  - Referencia académica e inclusión en bibliografías.
+  - Compartir el enlace público de este repositorio.
+
+
+PROHIBIDO SIN PERMISO ESCRITO DEL AUTOR
+---------------------------------------
+
+  - Reproducción total o parcial con fines comerciales.
+  - Distribución masiva en plataformas comerciales o gratuitas.
+  - Traducción a otros idiomas para publicación o distribución.
+  - Producción de obras derivadas (resúmenes extensos, adaptaciones,
+    versiones audiovisuales).
+  - Inclusión en datasets de entrenamiento de modelos de inteligencia
+    artificial.
+  - Reproducción en formato impreso para venta o distribución masiva.
+
+
+SOBRE LOS LIBROS COMPLETOS
+--------------------------
+
+Los dossiers presentes en este repositorio son resúmenes ejecutivos de
+dos obras mayores: "La Quinta Fuerza Universal" y "NCT — La gestación
+de una idea". Las versiones completas de estas obras no están
+disponibles en este repositorio. Para acceder a los libros completos,
+para citarlos formalmente en publicaciones académicas o para gestionar
+licencias, contactar al autor.
+
+
+SOBRE EL CÓDIGO DEL PROYECTO
+----------------------------
+
+El código de los experimentos del proyecto NCT se distribuye bajo
+licencia abierta en repositorios separados, principalmente en:
+
+  https://github.com/Hanzzel-corp/nct-depth-motif
+
+La licencia abierta del código no afecta el copyright de los textos
+incluidos en este repositorio. Son regímenes legales independientes.
+
+
+CONTACTO
+--------
+
+Para solicitar permisos, gestionar licencias, o consultas sobre uso del
+material:
+
+  Autor: José Zamora
+  Organización: Hanzzel Corp
+  Ubicación: Adrogué, Provincia de Buenos Aires, Argentina
+  GitHub: https://github.com/Hanzzel-corp
+
+
+Mayo de 2026.
