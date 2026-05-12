@@ -5,8 +5,9 @@ COPYRIGHT — Dossiers Hanzzel Corp / Proyecto NCT
 
 Este repositorio contiene los siguientes documentos:
 
-  - NCT_La_gestacion_Dossier.pdf
   - La_Quinta_Fuerza_Dossier.pdf
+  - NCT_La_gestacion_Dossier.pdf
+  - CQ_Dossier.pdf
 
 Estos documentos son obras protegidas bajo la Ley 11.723 de Propiedad
 Intelectual de la República Argentina y los tratados internacionales
@@ -41,11 +42,23 @@ SOBRE LOS LIBROS COMPLETOS
 --------------------------
 
 Los dossiers presentes en este repositorio son resúmenes ejecutivos de
-dos obras mayores: "La Quinta Fuerza Universal" y "NCT — La gestación
-de una idea". Las versiones completas de estas obras no están
-disponibles en este repositorio. Para acceder a los libros completos,
-para citarlos formalmente en publicaciones académicas o para gestionar
-licencias, contactar al autor.
+tres obras mayores del proyecto NCT:
+
+  1. "La Quinta Fuerza Universal" — libro técnico con el experimento
+     validado sobre NYU Depth V2, su matemática completa y sus
+     condiciones de falsabilidad.
+
+  2. "NCT — La gestación de una idea" — bitácora del proceso de
+     veinticinco meses de desarrollo del proyecto desde Argentina.
+
+  3. "Curvibits Cuánticos — Diseño y simulación de una unidad de
+     cómputo cuántico-inspirada" — tercer libro sobre los CQ, con
+     código auditable en PennyLane.
+
+Las versiones completas de estas obras no están disponibles en este
+repositorio. Para acceder a los libros completos, para citarlos
+formalmente en publicaciones académicas o para gestionar licencias,
+contactar al autor.
 
 
 SOBRE EL CÓDIGO DEL PROYECTO
