@@ -37,9 +37,9 @@ Resumen ejecutivo del tercer libro **Curvibits Cuánticos — Diseño y simulaci
 
 ## Sobre el proyecto
 
-NCT es una representación discreta basada en un alfabeto de cuatro símbolos `{+, −, 0, ~}` aplicado a tres ejes geométricos. El experimento principal valida su uso como corrección residual sobre detectores clásicos de discontinuidades en mapas de profundidad RGB-D.
+NCT es una representación discreta basada en un alfabeto de cuatro símbolos `{+, −, 0, ~}` aplicado a tres ejes geométricos. El experimento principal evalúa su uso como corrección residual sobre descriptores clásicos de discontinuidades en mapas de profundidad RGB-D; el resultado reportado es exploratorio y de magnitud modesta.
 
-El proyecto se ubica, por afinidad técnica, en la línea de *quantum-inspired classical computing* (Tang 2018 y trabajos posteriores) — produce comportamientos análogos a los cuánticos en hardware clásico común, sin hardware cuántico.
+El proyecto se ubica, por afinidad técnica, en la línea de *quantum-inspired classical computing* (Tang 2018 y trabajos posteriores) — explora ideas de computación clásica inspirada en conceptos cuánticos, sin hardware cuántico ni afirmaciones de comportamiento cuántico físico.
 
 Los **Curvibits Cuánticos** son la pieza más ambiciosa del proyecto en su forma actual: un diseño conceptual de unidad de cómputo cuántico-inspirada, con código Python auditable que corre en hardware doméstico usando PennyLane.
 
@@ -68,3 +68,11 @@ Para acceder a los libros completos, contactar al autor por la vía correspondie
 ---
 
 **Autor**: José Zamora · Hanzzel Corp · Adrogué, Buenos Aires, Argentina · Mayo 2026
+
+---
+
+## Dirección de investigación y autoría
+
+**José Zamora — Investigador principal independiente (Independent Principal Investigator), Hanzzel Corp.**
+
+Este repositorio es un proyecto individual del ecosistema Hanzzel Corp. Su pertenencia al ecosistema no implica integración técnica con NCT ni validación de resultados más allá de la evidencia documentada aquí.
